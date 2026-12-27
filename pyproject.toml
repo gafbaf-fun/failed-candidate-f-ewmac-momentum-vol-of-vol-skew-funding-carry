@@ -1,0 +1,26 @@
+[project]
+name = "failed-candidate-f-ewmac-momentum-vol-of-vol-skew-funding-carry"
+version = "1.0.0"
+description = "Trend, volatility and skew signals on 15 assets: a strategy study that failed, with the code to check it"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+    "polars>=2.2.0",
+    "pyarrow>=26.0.1",
+    "pytest>=9.2.0",
+    "requests>=2.34.2",
+    "scipy>=1.18.1",
+    "yfinance>=1.8.0",
+]
+
+[tool.uv.build-backend]
+module-name = "ml_bot"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"

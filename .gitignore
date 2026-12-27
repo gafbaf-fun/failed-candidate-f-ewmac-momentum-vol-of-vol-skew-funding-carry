@@ -1,0 +1,14 @@
+# Downloaded or rebuilt market data and study runs
+data/
+out/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local settings and secrets
+.env
+.env.*
+.DS_Store
